@@ -1,0 +1,8 @@
+{
+  "name": "Remix 3D Pillow Preview",
+  "description": "Interactive Three.js preview of the Blender-generated 3D pillow model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
